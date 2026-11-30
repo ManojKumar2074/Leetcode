@@ -40,6 +40,7 @@
 | [0219-contains-duplicate-ii](https://github.com/ManojKumar2074/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ManojKumar2074/Leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Array
 |  |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/ManojKumar2074/Leetcode/tree/master/0274-h-index) |
+| [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
 | [1288-remove-covered-intervals](https://github.com/ManojKumar2074/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Math
@@ -89,6 +91,7 @@
 | [0205-isomorphic-strings](https://github.com/ManojKumar2074/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ManojKumar2074/Leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
 | [1768-merge-strings-alternately](https://github.com/ManojKumar2074/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## Counting
 |  |
@@ -128,4 +131,8 @@
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/ManojKumar2074/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/ManojKumar2074/Leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/ManojKumar2074/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
