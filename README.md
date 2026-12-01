@@ -92,6 +92,7 @@
 | [0290-word-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ManojKumar2074/Leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
+| [0459-repeated-substring-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [1768-merge-strings-alternately](https://github.com/ManojKumar2074/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## Counting
 |  |
@@ -135,4 +136,16 @@
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/0389-find-the-difference) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/ManojKumar2074/Leetcode/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
