@@ -56,6 +56,7 @@
 | [1288-remove-covered-intervals](https://github.com/ManojKumar2074/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2256-minimum-average-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Sorting
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ManojKumar2074/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [1004-max-consecutive-ones-iii](https://github.com/ManojKumar2074/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [2256-minimum-average-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/2256-minimum-average-difference) |
 ## String
 |  |
 | ------- |
