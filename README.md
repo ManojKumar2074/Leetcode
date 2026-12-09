@@ -46,6 +46,7 @@
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ManojKumar2074/Leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ManojKumar2074/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ManojKumar2074/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ManojKumar2074/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ManojKumar2074/Leetcode/tree/master/0002-add-two-numbers) |
+| [0066-plus-one](https://github.com/ManojKumar2074/Leetcode/tree/master/0066-plus-one) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ManojKumar2074/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Dynamic Programming
