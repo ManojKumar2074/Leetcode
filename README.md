@@ -58,6 +58,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/ManojKumar2074/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1288-remove-covered-intervals](https://github.com/ManojKumar2074/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2256-minimum-average-difference](https://github.com/ManojKumar2074/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Sorting
@@ -72,6 +73,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/ManojKumar2074/Leetcode/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/ManojKumar2074/Leetcode/tree/master/0066-plus-one) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ManojKumar2074/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ManojKumar2074/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Dynamic Programming
